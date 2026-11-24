@@ -105,7 +105,7 @@ A student-support web application designed to bring academic resources and stude
 
 ### 3. QueueLess
 
-> A smart digital queue and appointment management platform that helps businesses manage customer appointments, waiting lists, and real-time queue activity while allowing customers to book appointments and track their queue status online.
+A smart digital queue and appointment management platform that helps businesses manage customer appointments, waiting lists, and real-time queue activity while allowing customers to book appointments and track their queue status online.
 
 **Technologies:** React19, Python, Flask, HTML, CSS3, JavaScript, Supabase PostgreSQL
 
