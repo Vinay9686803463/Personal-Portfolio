@@ -103,6 +103,14 @@ A student-support web application designed to bring academic resources and stude
 
 🔗 **GitHub Repository:** [Student Support AI](https://github.com/Vinay9686803463/student-support-ai)
 
+### 3. QueueLess
+
+> A smart digital queue and appointment management platform that helps businesses manage customer appointments, waiting lists, and real-time queue activity while allowing customers to book appointments and track their queue status online.
+
+**Technologies:** React19, Python, Flask, HTML, CSS3, JavaScript, Supabase PostgreSQL
+
+🔗 **GitHub Repository:** [QueueLess](https://github.com/Vinay9686803463/QueueLess)
+
 ---
 
 ## 📚 Education
