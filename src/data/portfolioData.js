@@ -67,7 +67,58 @@ export const projects = [
         ],
         githubUrl:
             "https://github.com/Vinay9686803463/student-support-ai"
-    }
+    },
+    {
+        id: "queueless",
+        title: "QueueLess",
+        category: "Web Development",
+        description:
+            "A smart digital queue and appointment management system that helps businesses manage customer appointments, waiting lists, and queues while allowing customers to book visits and track their position in real time.",
+        techStack: [
+            "React",
+            "JavaScript",
+            "Python",
+            "Flask",
+            "CSS3"
+        ],
+        highlights: [
+            "Separate customer and administrator portals.",
+            "Appointment booking and digital queue management.",
+            "Real-time customer queue tracking.",
+            "Business and customer management.",
+            "Customer authentication and appointment history."
+        ],
+        githubUrl:
+            "https://github.com/Vinay9686803463/QueueLess"
+   },
+   {
+    id: "shopgenius-ai",
+    title: "ShopGenius AI",
+    category: "AI & Web Development",
+    description:
+        "An AI-powered e-commerce platform built with the MERN stack that provides a smart online shopping experience with product browsing, cart management, order processing, and an AI-powered shopping assistant.",
+    techStack: [
+        "React",
+        "JavaScript",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Mongoose",
+        "Gemini AI",
+        "CSS3"
+    ],
+    highlights: [
+        "Modern and responsive e-commerce storefront.",
+        "Customer registration, login, and authentication.",
+        "Product browsing, search, and shopping cart management.",
+        "Order placement and order history.",
+        "Gemini AI-powered shopping assistant.",
+        "Separate administrator dashboard for product and order management.",
+        "Cloud deployment using Vercel, Render, and MongoDB Atlas."
+    ],
+    githubUrl:
+        "https://github.com/Vinay9686803463/ShopGenius-AI"
+}
 ];
 
 export const experienceTimeline = [];
@@ -139,7 +190,6 @@ export function queryChatbotResponse(query) {
 
   return "I can help with skills, projects, education, and contact information. Try asking about one of these topics.";
 }
-
 
 export const skillCategories = [
     {
