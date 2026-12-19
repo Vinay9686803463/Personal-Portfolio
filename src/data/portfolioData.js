@@ -118,7 +118,45 @@ export const projects = [
     ],
     githubUrl:
         "https://github.com/Vinay9686803463/ShopGenius-AI"
-}
+   },
+   {
+    id: "eventify",
+    title: "Eventify",
+    category: "Full Stack Web Development",
+    description:
+        "A full-stack event management and ticket booking platform that allows attendees to discover events, book tickets, and download QR passes. Organizers can manage events, scan tickets, and track attendance, while administrators oversee platform activity.",
+    techStack: [
+        "React",
+        "JavaScript",
+        "Vite",
+        "Python",
+        "FastAPI",
+        "SQLAlchemy",
+        "PostgreSQL",
+        "Neon",
+        "Upstash Redis",
+        "JWT",
+        "Resend",
+        "CSS3",
+        "Vercel"
+   ],
+   highlights: [
+        "Modern and responsive event discovery platform.",
+        "Secure user registration, login, and JWT authentication.",
+        "Separate attendee, organizer, and admin dashboards.",
+        "Event search, filtering, and category management.",
+        "Ticket booking, inventory management, and simulated payments.",
+        "QR ticket generation, downloads, and camera-based scanning.",
+        "Secure attendance verification and duplicate check-in prevention.",
+        "Event analytics, notifications, and saved favorites.",
+        "Email verification and password reset using Resend.",
+        "Distributed rate limiting using Upstash Redis.",
+        "Cloud deployment using Vercel and Neon PostgreSQL."
+   ],
+   githubUrl:
+       "https://github.com/Vinay9686803463/Eventify"
+},
+
 ];
 
 export const experienceTimeline = [];
