@@ -1,4 +1,6 @@
 
+// cspell:words Vinay Sollapure Bengaluru Karnataka Supabase MERN Eventify eventify PCMB Chikkodi Aditya Visvesvaraya
+
 export const personalInfo = {
     name: "Vinay Sollapure",
     title: "Full-Stack Developer",
@@ -69,6 +71,7 @@ export const projects = [
             "https://github.com/Vinay9686803463/student-support-ai"
     },
     {
+        // cspell:disable-next-line
         id: "queueless",
         title: "QueueLess",
         category: "Web Development",
@@ -92,6 +95,7 @@ export const projects = [
             "https://github.com/Vinay9686803463/QueueLess"
    },
    {
+    // cspell:disable-next-line
     id: "shopgenius-ai",
     title: "ShopGenius AI",
     category: "AI & Web Development",
