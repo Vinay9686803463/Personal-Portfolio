@@ -111,6 +111,14 @@ A smart digital queue and appointment management platform that helps businesses 
 
 🔗 **GitHub Repository:** [QueueLess](https://github.com/Vinay9686803463/QueueLess)
 
+### 4. Eventify
+
+A modern full-stack event management and ticket booking platform that allows attendees to discover events, book tickets, download QR passes, and manage bookings. Organizers can publish events, manage ticket inventory, scan QR tickets, and track attendance, while administrators oversee platform activity through dedicated dashboards.
+
+**Technologies:** React 19, Vite, JavaScript, CSS3, Python, FastAPI, SQLAlchemy, PostgreSQL (Neon), Upstash Redis, Resend, JWT, QR Codes, Vercel
+
+🔗 **GitHub Repository:** [Eventify](https://github.com/Vinay9686803463/Eventify)
+
 ---
 
 ## 📚 Education
