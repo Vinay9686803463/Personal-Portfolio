@@ -1,3 +1,4 @@
+// cspell:ignore Vinay Sollapure
 import { ArrowUp, Github, Linkedin, Mail } from "lucide-react";
 import { personalInfo } from "../data/portfolioData";
 
@@ -19,7 +20,7 @@ export default function Footer() {
                     <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
                         <div className="max-w-3xl">
                             <h2 className="text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-                                Let's engineer something <span className="italic text-[#C58C9B]">extraordinary.</span>
+                                Let's engineer something <span className="italic text-[#eee8ea]">extraordinary.</span>
                             </h2>
 
                             <p className="mt-5 text-sm leading-7 text-[#A5A9BC] sm:text-base">
